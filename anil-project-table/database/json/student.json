@@ -1,0 +1,62 @@
+[
+  {
+    "name": "Yahoo Baba",
+    "email": "yahoobaba@gmail.com",
+    "age": 20,
+    "city": 1
+  },
+  {
+    "name": "Salman Khan",
+    "email": "salman@gmail.com",
+    "age": 21,
+    "city": 2
+  },
+  {
+    "name": "Abhishek Bachan",
+    "email": "abhishek@gmail.com",
+    "age": 18,
+    "city": 3
+  },
+  {
+    "name": "Shahid Kapoor",
+    "email": "shahid@gmail.com",
+    "age": 19,
+    "city": 4
+  },
+  {
+    "name": "John Abraham",
+    "email": "john@gmail.com",
+    "age": 20,
+    "city": 5
+  },
+  {
+    "name": "Amir Khan",
+    "email": "amir@gmail.com",
+    "age": 19,
+    "city": 6
+  },
+  {
+    "name": "Hrithik Roshan",
+    "email": "hrithik@gmail.com",
+    "age": 21,
+    "city": 7
+  },
+  {
+    "name": "Akshay Kumar",
+    "email": "akshay@gmail.com",
+    "age": 21,
+    "city": 8
+  },
+  {
+    "name": "Suniel Shetty",
+    "email": "suniel@gmail.com",
+    "age": 21,
+    "city": 9
+  },
+  {
+    "name": "Aishwarya Rai",
+    "email": "aishwarya@gmail.com",
+    "age": 19,
+    "city": 10
+  }
+]

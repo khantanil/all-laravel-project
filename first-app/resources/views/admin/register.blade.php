@@ -1,0 +1,1 @@
+<h2>This is Register page</h2>
